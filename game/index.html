@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thunderstorm Highway GP — Best Racing Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070d18; height: 100%; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { position: relative; width: min(100vw, 177.78vh); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    background: #16233a; image-rendering: auto;
+  }
+  #note {
+    position: absolute; left: 0; right: 0; bottom: -26px;
+    color: #64748b; font-size: 12px; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">Thunderstorm Highway GP — 8 cars, 3 laps, one flooded highway. ↑ gas · ↓ brake · ← → steer · SPACE drift · P pause · M mute. No network, no files, just rain.</div>
+</div>
+<script src="src/track.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/car.js"></script>
+<script src="src/opponents.js"></script>
+<script src="src/race.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
